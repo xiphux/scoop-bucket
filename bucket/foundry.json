@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "CLI for managing AI agent workspaces using git worktrees and terminal automation",
   "homepage": "https://github.com/xiphux/foundry",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/xiphux/foundry/releases/download/v0.7.0/foundry-x86_64-pc-windows-msvc.zip",
-      "hash": "b7d938a4195f1ac907de0d736ad560252700dbea1199e98b5822d8f173ca47d0"
+      "url": "https://github.com/xiphux/foundry/releases/download/v0.7.1/foundry-x86_64-pc-windows-msvc.zip",
+      "hash": "850f3a897d437aadf31ebfec0d749cd0b338d5aeaec02cf3451816a1df3b7f1e"
     }
   },
   "bin": "foundry.exe",
